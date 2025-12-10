@@ -1,0 +1,123 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projetos\\csharp\\TesteSanitizeLib\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8A7722EE-D2F2-44B2-8BAA-D6D56838C7B5}|TesteSanitizeLib\\TesteSanitizeLib.csproj|d:\\projetos\\csharp\\testesanitizelib\\testesanitizelib\\sanitizerules\\sanitizecontract\\sanitizerulebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A7722EE-D2F2-44B2-8BAA-D6D56838C7B5}|TesteSanitizeLib\\TesteSanitizeLib.csproj|solutionrelative:testesanitizelib\\sanitizerules\\sanitizecontract\\sanitizerulebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A7722EE-D2F2-44B2-8BAA-D6D56838C7B5}|TesteSanitizeLib\\TesteSanitizeLib.csproj|d:\\projetos\\csharp\\testesanitizelib\\testesanitizelib\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A7722EE-D2F2-44B2-8BAA-D6D56838C7B5}|TesteSanitizeLib\\TesteSanitizeLib.csproj|solutionrelative:testesanitizelib\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A7722EE-D2F2-44B2-8BAA-D6D56838C7B5}|TesteSanitizeLib\\TesteSanitizeLib.csproj|d:\\projetos\\csharp\\testesanitizelib\\testesanitizelib\\controllers\\valuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A7722EE-D2F2-44B2-8BAA-D6D56838C7B5}|TesteSanitizeLib\\TesteSanitizeLib.csproj|solutionrelative:testesanitizelib\\controllers\\valuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A7722EE-D2F2-44B2-8BAA-D6D56838C7B5}|TesteSanitizeLib\\TesteSanitizeLib.csproj|d:\\projetos\\csharp\\testesanitizelib\\testesanitizelib\\sanitizerules\\rules\\cvvsanitizationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A7722EE-D2F2-44B2-8BAA-D6D56838C7B5}|TesteSanitizeLib\\TesteSanitizeLib.csproj|solutionrelative:testesanitizelib\\sanitizerules\\rules\\cvvsanitizationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A7722EE-D2F2-44B2-8BAA-D6D56838C7B5}|TesteSanitizeLib\\TesteSanitizeLib.csproj|d:\\projetos\\csharp\\testesanitizelib\\testesanitizelib\\sanitizerules\\rules\\addresssanitizationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A7722EE-D2F2-44B2-8BAA-D6D56838C7B5}|TesteSanitizeLib\\TesteSanitizeLib.csproj|solutionrelative:testesanitizelib\\sanitizerules\\rules\\addresssanitizationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A7722EE-D2F2-44B2-8BAA-D6D56838C7B5}|TesteSanitizeLib\\TesteSanitizeLib.csproj|d:\\projetos\\csharp\\testesanitizelib\\testesanitizelib\\recognizers\\sanittizeemail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A7722EE-D2F2-44B2-8BAA-D6D56838C7B5}|TesteSanitizeLib\\TesteSanitizeLib.csproj|solutionrelative:testesanitizelib\\recognizers\\sanittizeemail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Projetos\\csharp\\TesteSanitizeLib\\TesteSanitizeLib\\Program.cs",
+              "RelativeDocumentMoniker": "TesteSanitizeLib\\Program.cs",
+              "ToolTip": "D:\\Projetos\\csharp\\TesteSanitizeLib\\TesteSanitizeLib\\Program.cs",
+              "RelativeToolTip": "TesteSanitizeLib\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAiwBYAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T19:38:33.919Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SanitizeRuleBase.cs",
+              "DocumentMoniker": "D:\\Projetos\\csharp\\TesteSanitizeLib\\TesteSanitizeLib\\SanitizeRules\\SanitizeContract\\SanitizeRuleBase.cs",
+              "RelativeDocumentMoniker": "TesteSanitizeLib\\SanitizeRules\\SanitizeContract\\SanitizeRuleBase.cs",
+              "ToolTip": "D:\\Projetos\\csharp\\TesteSanitizeLib\\TesteSanitizeLib\\SanitizeRules\\SanitizeContract\\SanitizeRuleBase.cs",
+              "RelativeToolTip": "TesteSanitizeLib\\SanitizeRules\\SanitizeContract\\SanitizeRuleBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T12:48:00.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ValuesController.cs",
+              "DocumentMoniker": "D:\\Projetos\\csharp\\TesteSanitizeLib\\TesteSanitizeLib\\Controllers\\ValuesController.cs",
+              "RelativeDocumentMoniker": "TesteSanitizeLib\\Controllers\\ValuesController.cs",
+              "ToolTip": "D:\\Projetos\\csharp\\TesteSanitizeLib\\TesteSanitizeLib\\Controllers\\ValuesController.cs",
+              "RelativeToolTip": "TesteSanitizeLib\\Controllers\\ValuesController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCEAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:21:41.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CvvSanitizationRule.cs",
+              "DocumentMoniker": "D:\\Projetos\\csharp\\TesteSanitizeLib\\TesteSanitizeLib\\SanitizeRules\\Rules\\CvvSanitizationRule.cs",
+              "RelativeDocumentMoniker": "TesteSanitizeLib\\SanitizeRules\\Rules\\CvvSanitizationRule.cs",
+              "ToolTip": "D:\\Projetos\\csharp\\TesteSanitizeLib\\TesteSanitizeLib\\SanitizeRules\\Rules\\CvvSanitizationRule.cs",
+              "RelativeToolTip": "TesteSanitizeLib\\SanitizeRules\\Rules\\CvvSanitizationRule.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwBkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:45:09.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddressSanitizationRule.cs",
+              "DocumentMoniker": "D:\\Projetos\\csharp\\TesteSanitizeLib\\TesteSanitizeLib\\SanitizeRules\\Rules\\AddressSanitizationRule.cs",
+              "RelativeDocumentMoniker": "TesteSanitizeLib\\SanitizeRules\\Rules\\AddressSanitizationRule.cs",
+              "ToolTip": "D:\\Projetos\\csharp\\TesteSanitizeLib\\TesteSanitizeLib\\SanitizeRules\\Rules\\AddressSanitizationRule.cs",
+              "RelativeToolTip": "TesteSanitizeLib\\SanitizeRules\\Rules\\AddressSanitizationRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:33:41.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SanittizeEmail.cs",
+              "DocumentMoniker": "D:\\Projetos\\csharp\\TesteSanitizeLib\\TesteSanitizeLib\\Recognizers\\SanittizeEmail.cs",
+              "RelativeDocumentMoniker": "TesteSanitizeLib\\Recognizers\\SanittizeEmail.cs",
+              "ToolTip": "D:\\Projetos\\csharp\\TesteSanitizeLib\\TesteSanitizeLib\\Recognizers\\SanittizeEmail.cs",
+              "RelativeToolTip": "TesteSanitizeLib\\Recognizers\\SanittizeEmail.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T14:53:11.514Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
